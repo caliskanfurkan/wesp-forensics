@@ -1,4 +1,4 @@
-# wesp_forensics
+# wesp-forensics
 
 A small, dependency-free Python tool that pulls forensic data out of the **Windows Endpoint Security Platform (WESP)**. It uses only the WESP core:
 
